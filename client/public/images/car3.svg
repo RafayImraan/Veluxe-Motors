@@ -1,0 +1,25 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0c11" />
+      <stop offset="55%" stop-color="#141821" />
+      <stop offset="100%" stop-color="#0a0c11" />
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e6c47a" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#f7d9a0" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#e6c47a" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg3)" />
+  <rect x="140" y="675" width="1320" height="6" fill="#1d2330" />
+  <rect x="220" y="715" width="1160" height="4" fill="#1a202b" />
+  <g opacity="0.92">
+    <path d="M260 645 L520 520 L1110 520 L1370 645 Z" fill="#111721" />
+    <path d="M440 555 L680 475 L1000 475 L1180 555 Z" fill="#1a222d" />
+    <rect x="650" y="445" width="300" height="36" fill="#121823" />
+    <rect x="560" y="585" width="480" height="20" fill="url(#accent3)" />
+    <circle cx="520" cy="665" r="70" fill="#0c0f15" stroke="#2d3542" stroke-width="6" />
+    <circle cx="1160" cy="665" r="70" fill="#0c0f15" stroke="#2d3542" stroke-width="6" />
+  </g>
+</svg>

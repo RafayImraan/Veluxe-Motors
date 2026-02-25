@@ -1,0 +1,26 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0c11" />
+      <stop offset="55%" stop-color="#151b24" />
+      <stop offset="100%" stop-color="#0a0c11" />
+    </linearGradient>
+    <radialGradient id="glowc" cx="0.2" cy="0.3" r="0.8">
+      <stop offset="0%" stop-color="#e6c47a" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bgc)" />
+  <rect width="1600" height="1000" fill="url(#glowc)" />
+  <g opacity="0.8">
+    <rect x="180" y="240" width="1240" height="520" rx="36" fill="#0f131a" stroke="#2b3240" stroke-width="4" />
+    <rect x="280" y="320" width="1040" height="80" rx="20" fill="#141a23" />
+    <rect x="280" y="440" width="720" height="40" rx="16" fill="#1a202b" />
+    <rect x="280" y="520" width="540" height="28" rx="12" fill="#232a36" />
+    <rect x="280" y="590" width="620" height="18" rx="10" fill="#1c222d" />
+  </g>
+  <g opacity="0.8">
+    <circle cx="1240" cy="600" r="100" fill="#0b0e14" stroke="#2e3642" stroke-width="6" />
+    <circle cx="1240" cy="600" r="60" fill="#121723" />
+  </g>
+</svg>

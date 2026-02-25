@@ -1,0 +1,24 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0c12" />
+      <stop offset="55%" stop-color="#151c26" />
+      <stop offset="100%" stop-color="#0a0c12" />
+    </linearGradient>
+    <radialGradient id="gloe" cx="0.3" cy="0.2" r="0.8">
+      <stop offset="0%" stop-color="#e6c47a" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bge)" />
+  <rect width="1600" height="1000" fill="url(#gloe)" />
+  <g opacity="0.85">
+    <rect x="160" y="260" width="1280" height="480" rx="40" fill="#0f141c" stroke="#2a3240" stroke-width="4" />
+    <rect x="260" y="340" width="1080" height="90" rx="24" fill="#141b25" />
+    <rect x="260" y="460" width="820" height="50" rx="18" fill="#1a212c" />
+    <rect x="260" y="540" width="680" height="28" rx="12" fill="#242c38" />
+  </g>
+  <g opacity="0.8">
+    <rect x="260" y="620" width="980" height="14" rx="7" fill="#e6c47a" fill-opacity="0.28" />
+  </g>
+</svg>
